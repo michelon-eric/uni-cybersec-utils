@@ -64,6 +64,10 @@ def str_to_binary(text: str) -> bytes:
     return text.encode("utf-8")
 
 
+def binary_to_str(data: bytes) -> str:
+    return data.decode("utf-8")
+
+
 def str_to_binstr(text: str) -> str:
     return "".join(f"{b:08b}" for b in text.encode("utf-8"))
 
@@ -238,3 +242,4 @@ BG_CYAN = "\033[46m"
 BG_WHITE = "\033[47m"
 
 RESET = "\033[0m"
+
